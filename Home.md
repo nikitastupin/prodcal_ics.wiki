@@ -1,1 +1,1 @@
-You can clone disabled repositories! :)
+You can clone disabled wikis! :)
